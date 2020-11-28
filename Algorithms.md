@@ -12,3 +12,5 @@ Set tag to VISITED in every Node in g that has path from n to it. See also [DFS]
 * ### shortestPathDist(int src, int dest)
 Used dijkstra's algo for calculated the shortset path from the source node to the destination ones in the best efficient way.
 
+* ### copy()
+Return a copy of the graph.
