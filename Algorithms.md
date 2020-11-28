@@ -1,4 +1,4 @@
-The algorithms calculate the Directed weighted graph, and we can used it for our pokemon game.
+The algorithms calculate the [Directed Weighted Graph](https://github.com/Idanturjeman/PokemonGame/wiki/Directed-Weighted-Graph), and we can used it for our pokemon game.
 
 ## The function methods
 
