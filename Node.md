@@ -1,4 +1,4 @@
-This node contain map of [edges](https://github.com/Idanturjeman/PokemonGame/wiki/Edge) and using a Geo location.
+This node contain map of [edges](https://github.com/Idanturjeman/PokemonGame/wiki/Edge) and using a [Geo location](https://github.com/Idanturjeman/PokemonGame/wiki/Geo-Location).
 
 ## The functions methods
 
