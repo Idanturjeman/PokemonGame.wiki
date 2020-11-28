@@ -2,14 +2,27 @@ This node contain map of edges and using a Geo location.
 
 ## The functions methods
 
-* ### get\setFather(node_data father)
-Getting or setting the node we come from.
+* ### getFather()
+Getting the node that we come from.
+
+* ### setFather(node_data father)
+Setting the node that we come from.
 
 * ### getKey()
 Return the key of the node, which is the node id.
 
-* ### get\setLocation()
-Getting or setting the geo location
+* ### getLocation()
+Getting the geo location.
 
-* ### get\setWeight(double w)
-Getting or setting the node weight.
+* ### setLocation()
+Setting the geo location.
+
+* ### getWeight()
+Getting the node weight.
+
+* ### setWeight(double w)
+Setting the node weight.
+
+
+
+
