@@ -1,4 +1,4 @@
-This graph is a directed and weighted and he contain and using nodes and edges.
+This graph is a directed and weighted and he contain a map of nodes.
 
 ## The functions methods
 
