@@ -1,4 +1,4 @@
-This node contain map of edges and using a Geo location.
+This node contain map of [edges](https://github.com/Idanturjeman/PokemonGame/wiki/Edge) and using a Geo location.
 
 ## The functions methods
 
