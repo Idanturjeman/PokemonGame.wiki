@@ -1,4 +1,4 @@
-## Welcome to the PackmanGame wiki!
+## Welcome to the PokemonGame wiki!
 
 Now is not all about algorithms and calculations,
 it's also to enjoy the game!
