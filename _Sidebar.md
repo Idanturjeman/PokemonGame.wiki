@@ -8,3 +8,4 @@
 * [Directed Weighted Graph](https://github.com/Idanturjeman/PokemonGame/wiki/Directed-Weighted-Graph)
 * [Node](https://github.com/Idanturjeman/PokemonGame/wiki/Node)
 * [Edge](https://github.com/Idanturjeman/PokemonGame/wiki/Edge)
+* [Geo Location](https://github.com/Idanturjeman/PokemonGame/wiki/Geo-Location)
