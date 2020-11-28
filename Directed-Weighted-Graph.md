@@ -1,4 +1,4 @@
-This graph is a directed and weighted and he contain a map of [nodes](https://github.com/Idanturjeman/PokemonGame/wiki/Node).
+This graph is a directed and weighted and he contain a map of [Nodes](https://github.com/Idanturjeman/PokemonGame/wiki/Node).
 
 ## The functions methods
 
