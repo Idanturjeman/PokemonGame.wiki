@@ -5,4 +5,4 @@ it's also to enjoy the game!
 
 ![alt text]()
 
-**For more information go to [Algorithms](https://github.com/Idanturjeman/PokemonGame/wiki/Algorithms) to figure how things are working**.
+**For more [information](https://github.com/Idanturjeman/PokemonGame/wiki/Algorithms) to figure how things are working**.
