@@ -1,4 +1,4 @@
-Here is the main diff from [ShortedPathOnGraph](https://github.com/Idanturjeman/ShortedPathOnGraph) project, we have a Agents that looking for the pokemons, we can see here the algo of the game, and also we have the graphics part that allow to us to see it visually. 
+Here is the main diff from [ShortedPathOnGraph](https://github.com/Idanturjeman/ShortedPathOnGraph) project, we have a [Agents](https://github.com/Idanturjeman/PokemonGame/wiki/Agents) that looking for the [pokemons](https://github.com/Idanturjeman/PokemonGame/wiki/Pokemons), we can see here the algo of the game, and also we have the graphics part that allow to us to see it visually. 
 
 
 ## The Function Methods
