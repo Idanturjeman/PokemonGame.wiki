@@ -4,8 +4,13 @@
 
 **Pokemon game Project**
 
+**Graph part**
+
 * [Algorithms](https://github.com/Idanturjeman/PokemonGame/wiki/Algorithms)
 * [Directed Weighted Graph](https://github.com/Idanturjeman/PokemonGame/wiki/Directed-Weighted-Graph)
 * [Node](https://github.com/Idanturjeman/PokemonGame/wiki/Node)
 * [Edge](https://github.com/Idanturjeman/PokemonGame/wiki/Edge)
 * [Geo Location](https://github.com/Idanturjeman/PokemonGame/wiki/Geo-Location)
+
+**Game part**
+* [Game Service](https://github.com/Idanturjeman/PokemonGame/wiki/Game-Service)
