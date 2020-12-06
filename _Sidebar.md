@@ -14,3 +14,4 @@
 
 **Game part**
 * [Game Service](https://github.com/Idanturjeman/PokemonGame/wiki/Game-Service)
+* [Pokemons](https://github.com/Idanturjeman/PokemonGame/wiki/Pokemons)
