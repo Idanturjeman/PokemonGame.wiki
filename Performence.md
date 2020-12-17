@@ -2,7 +2,7 @@ Here we are testing our performence in our graph at each level, the score calcul
  of the [pokemons](https://github.com/Idanturjeman/PokemonGame/wiki/Pokemons) that we eating and the quantity of the move calls.
 
 
-### The score at each level:
+## The score at each level:
 
 * level 0: 
 * level 1:
