@@ -1,3 +1,6 @@
+Those agents need to eat as many as they can of [pokemons](https://github.com/Idanturjeman/PokemonGame/wiki/Pokemons). 
+
+
 ## The Function Methods
 
 * ### getSpeed()
