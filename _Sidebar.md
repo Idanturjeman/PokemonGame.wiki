@@ -17,3 +17,4 @@
 * [Pokemons](https://github.com/Idanturjeman/PokemonGame/wiki/Pokemons)
 * [Agents](https://github.com/Idanturjeman/PokemonGame/wiki/Agents)
 * [Performence](https://github.com/Idanturjeman/PokemonGame/wiki/Performence)
+* [Move Data](https://github.com/Idanturjeman/PokemonGame/wiki/Move-Data)
