@@ -1,6 +1,6 @@
 This represent the main calculate of the Game Data, the lower the number of calls - the higher the score.
 
-### The Fanction Methods
+## The Fanction Methods
 
 * ### init(Agent thread, CL_Agent agent)
 The central method of move data.
