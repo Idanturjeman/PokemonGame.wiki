@@ -5,4 +5,4 @@ it's also to enjoy the game!. The main idea on this project game is that we have
 
 ![alt text](https://blog.coursera.org/wp-content/uploads/2019/03/blog-ASU-image-1.png)
 
-**For more [information](https://github.com/Idanturjeman/PokemonGame/wiki/Algorithms) to figure how things are working**.
+**To [figure](https://github.com/Idanturjeman/PokemonGame/wiki/Algorithms) how things are working**.
