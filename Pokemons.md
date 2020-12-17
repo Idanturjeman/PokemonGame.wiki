@@ -1,3 +1,5 @@
+Those pokemons are present on the [edges](https://github.com/Idanturjeman/PokemonGame/wiki/Edge) of the [graph](https://github.com/Idanturjeman/PokemonGame/wiki/Directed-Weighted-Graph) and we need to eat as many as we can of them.
+
 ## The Function Methods
 
 * ### getEdge()
