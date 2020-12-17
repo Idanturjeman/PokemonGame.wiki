@@ -2,9 +2,9 @@
 
 * [Home](https://github.com/Idanturjeman/PokemonGame/wiki)
 
-**Pokemon game Project**
+**Pokemon Game Project**
 
-**Graph part**
+**Graph Part**
 
 * [Algorithms](https://github.com/Idanturjeman/PokemonGame/wiki/Algorithms)
 * [Directed Weighted Graph](https://github.com/Idanturjeman/PokemonGame/wiki/Directed-Weighted-Graph)
@@ -12,9 +12,12 @@
 * [Edge](https://github.com/Idanturjeman/PokemonGame/wiki/Edge)
 * [Geo Location](https://github.com/Idanturjeman/PokemonGame/wiki/Geo-Location)
 
-**Game part**
+**Game Part**
 * [Game Service](https://github.com/Idanturjeman/PokemonGame/wiki/Game-Service)
 * [Pokemons](https://github.com/Idanturjeman/PokemonGame/wiki/Pokemons)
 * [Agents](https://github.com/Idanturjeman/PokemonGame/wiki/Agents)
 * [Performence](https://github.com/Idanturjeman/PokemonGame/wiki/Performence)
 * [Move Data](https://github.com/Idanturjeman/PokemonGame/wiki/Move-Data)
+
+**GUI Part**
+* [Frame Data](https://github.com/Idanturjeman/PokemonGame/wiki/Frame-Data)
