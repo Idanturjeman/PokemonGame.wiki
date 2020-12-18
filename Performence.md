@@ -1,5 +1,5 @@
 Here we are testing our performence in our graph at each level, the score calculate from the amount
- of the [pokemons](https://github.com/Idanturjeman/PokemonGame/wiki/Pokemons) that we eating and the quantity of the move calls.
+ of the [pokemons](https://github.com/Idanturjeman/PokemonGame/wiki/Pokemons) that we eating and the quantity of the [move](https://github.com/Idanturjeman/PokemonGame/wiki/Move-Data) calls.
 
 
 ## The score at each scenario according to *my computer*:
