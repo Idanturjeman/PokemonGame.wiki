@@ -13,7 +13,7 @@ Setting the speed of this agent to the v value.
 Get the sleeping time from mover and wait
        to move the agent again.
 
-* ### setPrevPok(CL_Pokemon _prevPok)
+* ### setPriorPokemon(CL_Pokemon _prevPok)
 Sets the new previous pokemon that was targeted.
 
 * ### setAgent(CL_Agent agent)
