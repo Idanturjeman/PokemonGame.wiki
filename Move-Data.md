@@ -7,7 +7,7 @@ The central method of move data.
        moves the agents, check for congestions
        and check if an agent is stuck or without nodes.
 
-* ### getTime(int nextNode)
+* ### checkOnClock(int nextNode)
 Calculate the sleeping time of the agents according to their targets.
 
 * ### moveAgents()
@@ -17,10 +17,10 @@ Communicate with the server to move and get
 * ### nextNode(int src)
 Calculate the path of the agent.
 
-* ### findPkm(List<CL_Pokemon> pokes, int src)
+* ### checkPokemon(List<CL_Pokemon> pokes, int src)
 Finds the closet pokemon with the highest value and reserve it.
 
-* ### reserveNextPok(List<CL_Pokemon> pokes, int src)
+* ### findNextPokemon(List<CL_Pokemon> pokes, int src)
 Reserve another target for the agent closest
        to it's current target.
 
